@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow">
+<title>Support — Bug Squish</title>
+<meta name="description" content="Help and contact for Bug Squish — the offline, no-data tap-to-squish puzzle game.">
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    color: #1d1d1f;
+    background: #f5f5f7;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 32px 22px 64px; }
+  header { text-align: center; padding: 16px 0 8px; }
+  .logo { font-size: 40px; line-height: 1; }
+  h1 { font-size: 1.7rem; margin: 12px 0 4px; }
+  .sub { color: #6e6e73; font-size: 0.95rem; margin: 0 0 8px; }
+  .card {
+    background: #fff; border-radius: 16px; padding: 22px 26px; margin: 18px 0;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .contact {
+    background: #e8f5e9; border: 1px solid #c8e6c9; border-radius: 16px;
+    padding: 22px 24px; margin: 22px 0; text-align: center;
+  }
+  .contact a {
+    display: inline-block; margin-top: 6px; font-size: 1.15rem; font-weight: 700;
+  }
+  h2 { font-size: 1.12rem; margin: 0 0 8px; }
+  p { margin: 0 0 12px; }
+  a { color: #1a7f37; }
+  details { margin: 0; }
+  summary { font-weight: 600; cursor: pointer; padding: 4px 0; }
+  .answer { padding: 4px 0 8px; }
+  footer { text-align: center; color: #6e6e73; font-size: 0.85rem; margin-top: 32px; }
+  .nav { text-align: center; margin: 0 0 8px; }
+  .nav a { margin: 0 10px; font-size: 0.9rem; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #f5f5f7; background: #000; }
+    .card { background: #1c1c1e; box-shadow: none; }
+    .contact { background: #14321a; border-color: #1f5a2e; }
+    .sub, footer { color: #98989d; }
+    a { color: #4cd964; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">🐞</div>
+    <h1>Bug Squish — Support</h1>
+    <p class="sub">A solo-made puzzle game. A real person reads every email.</p>
+  </header>
+
+  <div class="contact">
+    <p>Need help, found a bug, or have an idea? Email:</p>
+    <a href="mailto:bugsquishapp@gmail.com">bugsquishapp@gmail.com</a>
+    <p style="margin-top:10px;font-size:0.9rem;">We aim to reply within a few days.</p>
+  </div>
+
+  <div class="card">
+    <h2>Common questions</h2>
+
+    <details open>
+      <summary>I bought the full unlock but it's locked again (new phone / reinstall)</summary>
+      <p class="answer">Open the paywall (tap any locked level), or go to <strong>Settings → Restore Purchases</strong>, and tap <strong>Restore Purchases</strong>. As long as you're signed in to the same Apple ID you bought with, the full game re-unlocks at no extra charge.</p>
+    </details>
+
+    <details>
+      <summary>I deleted the app and lost my progress</summary>
+      <p class="answer">Bug Squish stores progress only on your device and runs no servers, so deleting the app erases your level progress permanently — there's no cloud backup to restore from. Your <em>purchase</em>, however, is safe: use <strong>Restore Purchases</strong> to get the full game back for free.</p>
+    </details>
+
+    <details>
+      <summary>Does Bug Squish work offline?</summary>
+      <p class="answer">Yes — completely. There's no login, no server, and no ads. You can play the entire game in airplane mode.</p>
+    </details>
+
+    <details>
+      <summary>Do you collect any of my data?</summary>
+      <p class="answer">No. Bug Squish collects no data, has no tracking or analytics, and contains no third-party software. See the <a href="privacy.html">Privacy Policy</a>.</p>
+    </details>
+
+    <details>
+      <summary>Is the game pay-to-win?</summary>
+      <p class="answer">No. The one-time $3.99 unlock buys <em>content</em> (the full campaign and the premium Daily tier), not power. Every level is beatable for free — there are no lives, energy timers, or paid advantages.</p>
+    </details>
+
+    <details>
+      <summary>How do I turn off sound, vibration, or motion?</summary>
+      <p class="answer">Open <strong>Settings</strong> from the title screen. You can mute audio, adjust sound and music volume, toggle vibration, and reduce motion.</p>
+    </details>
+
+    <details>
+      <summary>A level seems impossible</summary>
+      <p class="answer">Every level ships solvable — the developer mines each one with a solver bot before it ships. Tap retry for the same board (always free), or use <strong>New Board</strong> for a fresh sibling puzzle. Banked jar taps can give you one extra move when you're close. Still stuck? Email us the level number.</p>
+    </details>
+  </div>
+
+  <div class="nav">
+    <a href="privacy.html">Privacy Policy</a> ·
+    <a href="index.html">Home</a>
+  </div>
+  <footer>© 2026 Jared Grover · Bug Squish</footer>
+</div>
+</body>
+</html>
